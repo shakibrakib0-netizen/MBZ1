@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Zara ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div id="stars"></div>
+
+    <!-- Music -->
+    <audio id="bgMusic" loop>
+        <source src="music/song.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Music Button -->
+    <button id="musicBtn">
+        🎵
+    </button>
+
+    <!-- Main Card -->
+
+    <div class="container">
+
+        <h1>
+            For Zara 💙
+        </h1>
+
+        <p class="subtitle">
+            Made with love by Shakib
+        </p>
+
+        <div class="heart">
+            ❤️
+        </div>
+
+        <button id="openLetter">
+            Open My Heart
+        </button>
+
+    </div>
+
+
+    <!-- Love Letter -->
+
+    <div class="letter hidden">
+
+        <div class="letter-card">
+
+            <h2>Dear Zara ❤️</h2>
+
+            <p id="typingText"></p>
+
+            <button id="nextBtn">
+                Continue →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Memory Section -->
+
+    <section class="gallery hidden">
+
+        <h2>Our Memories 📸</h2>
+
+        <div class="photos">
+
+            <img src="images/photo1.jpg">
+
+            <img src="images/photo2.jpg">
+
+            <img src="images/photo3.jpg">
+
+        </div>
+
+        <button id="timerBtn">
+            Next ❤️
+        </button>
+
+    </section>
+
+
+
+    <!-- Relationship Timer -->
+
+    <section class="timer hidden">
+
+        <h2>
+            Together Since
+        </h2>
+
+        <h3>
+            6 May 2026 ❤️
+        </h3>
+
+        <div id="counter"></div>
+
+        <button id="finalBtn">
+            Final Surprise
+        </button>
+
+    </section>
+
+
+
+
+    <!-- Final Page -->
+
+    <section class="final hidden">
+
+        <h1>
+            I Love You Zara ❤️
+        </h1>
+
+        <p>
+
+            No matter what happens...
+
+            No matter where life takes us...
+
+            I'll always choose you.
+
+            Thank you for being my happiness.
+
+        </p>
+
+        <button id="loveBtn">
+            Click Me ❤️
+        </button>
+
+    </section>
+
+
+    <!-- Floating Hearts -->
+
+    <div id="hearts"></div>
+
+    <!-- Confetti -->
+
+    <canvas id="confetti"></canvas>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
